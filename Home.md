@@ -13,4 +13,4 @@ In this wiki you will find some useful informations about the plugin. Especially
 * Skin developer guide - Learn how to skin for InforService and use properties on MediaPortal homescreen
 * Skin changelog v1.74 to v1.8 - This is for skinner, who want to make their skins v1.8 compatible
 * InfoService changelog - See the changelog of InfoService
-* [Report a issue / Send a feature suggestion](Report a issue / Send a feature suggestion) - Please read this if you want to improve InfoService and/or report a issue
+* [Report a issue / Send a feature suggestion](Report an issue or send a feature suggestion) - Please read this if you want to improve InfoService and/or report a issue
