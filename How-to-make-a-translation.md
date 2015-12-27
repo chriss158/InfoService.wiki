@@ -39,7 +39,8 @@ If you use this method, please take care of the file encodings! The method with 
 ### Template
 Template updated: 27.12.2015
 
-`<?xml version="1.0" encoding="utf-8"?>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <Language name="English" characters="255">
   <Section name="unmapped">
     <String id="0">Refresh</String>
@@ -83,4 +84,5 @@ Template updated: 27.12.2015
     <String id="38">{0} new Item(s) - {1}</String>
     <String id="39">New messages on {0}!</String>
   </Section>
-</Language>`
+</Language>
+```
