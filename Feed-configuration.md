@@ -21,7 +21,8 @@ Check this, if you wan't a random feed selected with every feeds update.
 
 ### Show feed item publish time:
 ![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/Wiki/feed_publishtime.png)
- Check if you want to see when the feed item has been published. Uncheck if you don't want to see.
+
+Check if you want to see when the feed item has been published. Uncheck if you don't want to see.
 
 ### Show item publish time on All Feeds
 Choose this, if you want to only show the publush time in the feed item list of the "All Feeds" feed.
