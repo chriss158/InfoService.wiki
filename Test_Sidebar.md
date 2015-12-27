@@ -1,48 +1,21 @@
 **Intro**
-* [[Why Guard?]]
-* [[What people say about Guard]]
-* [[Guard Plugins]]
-* [[Guard alternatives]]
+
+* [Feature overview](Feature overview)
+* [Screenshots](Screenshots)
 
 **Installation**
 
-* [[System Notifications]]
-* [[Terminal Colors on Windows]]
-* [[Add Readline support to Ruby on Mac OS X]]
-* [[Which Growl library should I use]]
-* [[Efficient Filesystem Handling]]
+* [Plugin installation](Plugin installation)
 
 **Getting Started**
-
-* [[List of Guard Commands]]
-* [[Command Line Options for Guard]]
-* [[List of available Guards]]
-* [[Guardfile examples]]
-* [Run Guard within RubyMine](http://stackoverflow.com/questions/11996124/is-it-impossible-to-use-guard-with-rubymine/12000765#12000765)
-* [[Guardfile-DSL / Configuring-Guard|Guardfile-DSL---Configuring-Guard]]
-* [[Configuration Files]]
-* [[Interacting with Guard]]
-* [[Guard Signals|Interacting with Guard#guard-signals]]
-
-**Troubleshooting**
-
-* [[Understanding Guard]]
-
-**Advanced use of Guard**
-
-* [[Shared configurations]]
-* [[Hooks and callbacks]]
-* [[Correctly using the --watchdir option]]
-
-**Cookbooks**
-
-* [[Use Guard programmatically cookbook]]
-* [[Custom pry command cookbook]]
+* [How to use (Users)](How to use (Users))
 
 **Development**
 
-* [[Create a Guard]]
-* [[Programmatic use of Guard]]
-* [[Upgrading to Guard 2.0]]
-* [[Upgrade guide for existing guards to Guard v1.1]]
-* [[Analysis of inotify events for different editors]]
+* [How to make a translation](How to make a translation)
+* [Skin developer guide](Skin developer guide)
+* [Skin changelog v1.74 to v1.8](Skin changelog v1.74 to v1.8)
+
+**Troubleshooting**
+
+* [Report a issue / Send a feature suggestion](Report an issue or send a feature suggestion)
