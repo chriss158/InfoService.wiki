@@ -8,7 +8,14 @@
 * [Plugin installation](Plugin installation)
 
 **Getting Started**
-* [How to use (Users)](How to use (Users))
+* [[Feed configuration]]
+* [Add/Edit Feed](Add and edit Feed)
+* [[Feed GUI]]
+
+* [[Twitter configuration]]
+* [[Twitter GUI]]
+
+* [[Advanced configuration]]
 
 **Development**
 
