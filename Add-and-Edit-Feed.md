@@ -11,5 +11,5 @@ If you don't want so set a feed title on your own, then press this button and In
 If the feed has no own image, then you can set here your own image which InfoService will use in the InfoService MediaPortal GUI. If the feed has no image and you set here no image, then InfoService will use it's default image.
 
 ## Default zoom:
-The default zoom options works with the  GeckoBrowser and the WebBrowser (discontinued). Also this will work with some other webbrowser plugins if they use the interface of InfoService. Please have a look into the  Advanced Configuration of InfoService. 
- The webbrowser will use this value and zooms automatically into the webpage.
+This will work with some other webbrowser plugins if they use the interface of InfoService. Please have a look into the  Advanced Configuration of InfoService. 
+The webbrowser will use this value and zooms automatically into the webpage.
