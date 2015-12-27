@@ -1,4 +1,5 @@
-The feed URL and Title are need options. 
+The feed URL and Title are need options.
+
 **Attention:** InfoService will check the selected feed if it is valid after pressing the "Add" Button. So if you have a slow Internet connection, this could take a while because InfoService downloads the feed for checking.
 
 ## Get default feed title
