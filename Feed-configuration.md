@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/Config/feeds.png)
+![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/Wiki/feeds.png)
 
 Here you can add/edit/remove your feeds. The Feed "All Feeds" is a hardcoded feed which holds the number of items of each feed you've added, which you have configured in "Max items per feed for all feeds ticker".
 
