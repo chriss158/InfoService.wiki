@@ -1,5 +1,3 @@
-# Skin Changelog v1.74 to v1.8
-
 ## Skin behavior changes
 * Nothing
 
