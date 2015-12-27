@@ -18,13 +18,21 @@
 If you use this method, please take care of the file encodings! The method with MPLanguageTool (second method) will take care automatically about that. 
 
 1.Open folder: Vista/7: C:\ProgramData\Team MediaPortal\MediaPortal\language\InfoService or 2000/XP: C:\Documents and Settings\All Users\Team MediaPortal\MediaPortal\language\InfoService 
-2.Create a new file called strings_XX.xml where XX is your short country name. 
+
+2.Create a new file called strings_XX.xml where XX is your short country name.
+
 3.Open that file with a text editor. 
+
 4.Copy and paste the template below into that file. 
+
 5.Locate the line <Language name="XX" characters="255"> and change XX to your language. For example: English, German. 
+
 6.Now you can translate all the strings. 
+
 7.At last you can send me the file and i will add the language into the next release. 
+
 8.Contact me via e-mail: edgi@arcor.de 
+
 9.Or via forum thread/private message:  MediaPortal Forum - InfoService Thread
 
 ### Translation the new and better way (recommended)
