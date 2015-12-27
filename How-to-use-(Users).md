@@ -1,6 +1,6 @@
 Here you will find some informations how to setup InfoService to your needs.
 
-* [[Feeds configuration]]
+* [[Feed configuration]]
 * [Add/Edit Feed](Add and edit Feed)
 * [[Twitter configuration]]
 * [[Advanced configuration]]
