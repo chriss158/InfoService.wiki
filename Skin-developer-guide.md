@@ -136,4 +136,37 @@ Please provide some default images for your skin to InfoService. InfoService wil
 |defaultFeedItemRSS.png|-|Will be used as a thumbnail in the feed list control if the feed item has no own image. |
 |defaultTwitter.png|-|No Property is used. Should be used on the basichome if the twitter timeline is shown. |
 
+### Example
+Just add an item on your basichome. For exampe a Fadelabel and set it up as shown below:
 
+```xml
+<control><description>Feed Items</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <width>1160</width>
+    <height>50</height>
+    <posX>130</posX>
+    <posY>505</posY>
+    <font>mediastream12</font>
+        <textcolor>ff000000</textcolor>
+    <label>#infoservice.feed.titles</label>
+    <visible>plugin.isenabled(InfoService)</visible>
+</control>
+```
+If you want to give the users of your skin the possibility to change the feed, add the hyperlink tag with 16001 to your button. Example:
+```xml
+<control><description>feed image</description>
+    <type>button</type>
+    <id>1111</id>
+    <width>70</width>
+    <height>28</height>
+    <posY>505</posY>
+    <posX>60</posX>
+    <onup>1702</onup>
+    <hyperlink>16001</hyperlink>
+    <textureFocus>#infoservice.feed.img</textureFocus>
+    <textureNoFocus>#infoservice.feed.img</textureNoFocus>
+    <visible>plugin.isenabled(InfoService)</visible>
+</control>
+```
+If you want to give the user the possibility to show his twitter timelines, use the same example shown above, but use in the hyperlink tag 16003.
