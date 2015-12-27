@@ -25,7 +25,7 @@ If you use this method, please take care of the file encodings! The method with 
 6. Now you can translate all the strings. 
 7. At last you can send me the file and i will add the language into the next release. 
 8. Contact me via e-mail: edgi@arcor.de 
-9. Or via forum thread/private message:  MediaPortal Forum - InfoService Thread
+9. Or via forum thread/private message: [MediaPortal - InforService Forum](http://forum.team-mediaportal.com/forums/infoservice.522/)
 
 ### Translation the new and better way (recommended)
 
