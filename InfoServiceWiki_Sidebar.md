@@ -11,10 +11,8 @@
 * [[Feed configuration]]
 * [Add/Edit Feed](Add and edit Feed)
 * [[Feed GUI]]
-
 * [[Twitter configuration]]
 * [[Twitter GUI]]
-
 * [[Advanced configuration]]
 
 **Development**
