@@ -9,7 +9,7 @@ In this wiki you will find some useful informations about the plugin. Especially
 
 * [Plugin installation](Plugin installation) - Read how to install InfoService
 * How to use (Users) - Read how to use InfoService as a normal MediaPortal user
-* How to make a translation - Learn how to make a translation file for InfoService
+* [How to make a translation](How to make a translation) - Learn how to make a translation file for InfoService
 * Skin developer guide - Learn how to skin for InforService and use properties on MediaPortal homescreen
 * Skin changelog v1.74 to v1.8 - This is for skinner, who want to make their skins v1.8 compatible
 * [Report a issue / Send a feature suggestion](Report an issue or send a feature suggestion) - Please read this if you want to improve InfoService and/or report a issue
