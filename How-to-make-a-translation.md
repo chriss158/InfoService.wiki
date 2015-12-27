@@ -29,7 +29,7 @@ If you use this method, please take care of the file encodings! The method with 
 
 ### Translation the new and better way (recommended)
 
-1. Download the MPLanguageTool here:  MPLanguageTool 
+1. Download the MPLanguageTool here: [MPLanguageTool](https://github.com/MediaPortal/MediaPortal-1/blob/master/Tools/MPLanguageTool/bin/Release/MPLanguageTool.exe)
 2. Start MPLanguageTool.exe 
 3. Press "Load language file" and choose "MediaPortal 1". A browser folder dialog will open. 
 4. Choose the folder: Vista/7: C:\ProgramData\Team MediaPortal\MediaPortal\language\InfoService or 2000/XP: C:\Documents and Settings\All Users\Team MediaPortal\MediaPortal\language\InfoService 
