@@ -8,6 +8,9 @@ In this wiki you will find some useful informations about the plugin. Especially
 * [Screenshots](Screenshots) - Screenshots from InfoService v1.61
 
 
+
+
+
 * Plugin installation - Read how to install InfoService
 * Skins that use InfoService - A list of skins for MediaPortal which use InfoService
 * How to use (Users) - Read how to use InfoService as a normal MediaPortal user
