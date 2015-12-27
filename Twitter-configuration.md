@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/Wiki/twitter.png)
+
 Here you can setup your twitter account. To connect to your twitter account, InfoService uses OAuth. OAuth is a save way to connect to your twitter account. Also this gives much more possibilites for InfoService.
 
 To get your Twitter pin, just press the "Get PIN!" button. Here you have to click yes. A browser window will open with a 7-digit pin. Copy this pin into the "PIN:" textbox and press "Authorize!". 
