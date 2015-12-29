@@ -37,7 +37,7 @@ If you use this method, please take care of the file encodings! The method with 
 6. Now you can start creating a language file for InfoService!
 
 ### Template
-Template updated: 27.12.2015
+Template updated: 29.12.2015
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -83,6 +83,8 @@ Template updated: 27.12.2015
     <String id="37">Waiting for TwitterService update...</String>
     <String id="38">{0} new Item(s) - {1}</String>
     <String id="39">New messages on {0}!</String>
+    <String id="40">{0} new Tweet(s) - {1}</String>
+    <String id="41">New Tweets on {0}</String>
   </Section>
 </Language>
 ```
