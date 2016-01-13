@@ -76,6 +76,21 @@ Display twitter timelines and change timeline on home screen.
 |Button|5|Update twitter status|
 |Listcontrol|50|Shows all twitter messages in a list|
 
+### Skin file (NotifyBar)
+Display news or new tweets in a dialog.
+
+|Filename|Window ID|
+|:------------- |:-------------|
+|infoservice.notifybar.xml|16004 |
+
+### Controls
+|Control |Control ID|Description|
+|:------------- |:-------------|:-------------|
+|Button|4|Close button|
+|Button|7|Ok button (jumps to the news or to the new tweet in infoservice)|
+|Label|3|Header text of news or tweet user who has tweeted|
+|Image|5|Image of the feed or image of the user who has tweeted|
+
 ### Property items
 To show informations from InfoService on the home screen.
 
