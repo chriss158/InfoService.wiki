@@ -48,6 +48,7 @@ The property names are self-explained. Available skin settings are:
 ```
 ### Skin file (Feeds)
 Display feed items and change feed on home screen.
+![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/MP/mp1.png)
 
 |Filename|Window ID|
 |:------------- |:-------------|
@@ -63,6 +64,7 @@ Display feed items and change feed on home screen.
 
 ### Skin file (Twitter)
 Display twitter timelines and change timeline on home screen.
+![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/MP/mp5.png)
 
 |Filename|Window ID|
 |:------------- |:-------------|
@@ -78,6 +80,7 @@ Display twitter timelines and change timeline on home screen.
 
 ### Skin file (NotifyBar)
 Display news or new tweets in a dialog.
+![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/MP/mp9.png)
 
 |Filename|Window ID|
 |:------------- |:-------------|
