@@ -20,6 +20,7 @@
 * [How to make a translation](How to make a translation)
 * [Skin developer guide](Skin developer guide)
 * [Skin changelog](Skin changelog)
+* [Load parameters](Load parameters)
 
 **Troubleshooting**
 
