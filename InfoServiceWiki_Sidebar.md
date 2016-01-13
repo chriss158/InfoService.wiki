@@ -19,7 +19,7 @@
 
 * [How to make a translation](How to make a translation)
 * [Skin developer guide](Skin developer guide)
-* [Skin changelog v1.74 to v1.8](Skin changelog v1.74 to v1.8)
+* [Skin changelog](Skin changelog)
 
 **Troubleshooting**
 
