@@ -7,6 +7,9 @@ Here you can setup some settings, which the normal user doesn't need.
 ### Plugin name on home-screen:
 This sets the name of the plugin in the normal home screen on MediaPortal. This setting doesn't apply on the Basichome screen of MediaPortal.
 
+### Developer mode:
+This enables the developer mode. When enabled, it is easier to skin the NotifyBar (infoservice.notifybar.xml) because the NotifyBar dialog will be displayed every 25 seconds with an 20 seconds timeout. The text in this dialog will be created randomly.
+
 ## Logging
 
 ### Loging verbosity:
