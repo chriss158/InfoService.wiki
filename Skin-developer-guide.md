@@ -90,6 +90,7 @@ Display news or new tweets in a dialog.
 |Button|7|Ok button (jumps to the news or to the new tweet in infoservice)|
 |Label|3|Header text of news or tweet user who has tweeted|
 |Image|5|Image of the feed or image of the user who has tweeted|
+|Textboxscrollup|6|Details news text or tweet text|
 
 ### Property items
 To show informations from InfoService on the home screen.
