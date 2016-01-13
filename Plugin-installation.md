@@ -1,5 +1,5 @@
 # Plugin installation
-Before you use this plugin, be sure you have at least .NET Framework 3.5 installed on your pc, otherwise the plugin wont function.
+Before you use this plugin, be sure you have at least .NET Framework 4 installed on your pc, otherwise the plugin wont function.
 
 ## .ZIP Installation
 If you've downloaded the .rar package, follow these instructions:
@@ -20,7 +20,7 @@ Replace the % Values with the path your OS (look above!):
 ## .MPE1 Installation
 If you've downloaded the .mpe1 package, follow these instructions:
 
-1. Just run the MPInfoService-v161.MPE1 and install
+1. Just run the MPInfoService-vXXX.MPE1 and install
 2. Now you are ready to use InfoService! Please see the How to use guide.
 
 ## Additional Installation
