@@ -1,6 +1,6 @@
 # v1.82 to v1.83
 ## Skin behavior changes
-* New skin file: NotifyBar (infoservice.notifybar.xml).
+* New skin file: NotifyBar (infoservice.notifybar.xml). See [Skin developer guide]
 
 ## New/Changed/Removed skin properties
 
