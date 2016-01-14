@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/Wiki/advanced_configuration.png)
+![](https://raw.githubusercontent.com/hasenbolle/InfoService/master/Images/Wiki/advancedconfig.png)
 
 Here you can setup some settings, which the normal user doesn't need.
 
