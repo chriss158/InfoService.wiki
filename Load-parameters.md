@@ -1,4 +1,4 @@
-Since InfoService v1.83, the plugin can be loaded with parameters.
+Since InfoService v1.85, the plugin can be loaded with parameters.
 
 ### Parameters
 |Parameter|Description|
@@ -16,17 +16,17 @@ Since InfoService v1.83, the plugin can be loaded with parameters.
 Open a feed (Index 2) with a selected item in the InfoService feed window from c#:
 
 ```csharp
-GUIWindowManager.ActivateWindow(16001, string.Format("feedIndex:{0},feedItemIndex:{1}", 2, 0));
+GUIWindowManager.ActivateWindow(16001, string.Format("feedIndex:\"{0}\",feedItemIndex:\"{1}\"", 2, 0));
 ```
 
 Open the feed with title "Spiegel.de" with a selected item in the InfoService feed window from c#:
 
 ```csharp
-GUIWindowManager.ActivateWindow(16001, string.Format("feedTitle:{0},feedItemIndex:{1}", "Spiegel.de", 3));
+GUIWindowManager.ActivateWindow(16001, string.Format("feedTitle:\"{0}\",feedItemIndex:\"{1}\"", "Spiegel.de", 3));
 ```
 
 Open the home timeline in the InfoService twitter window from c#:
 
 ```csharp
-GUIWindowManager.ActivateWindow(16003, string.Format("twitterTimeline:{0}", "Home Timeline"));
+GUIWindowManager.ActivateWindow(16003, string.Format("twitterTimeline:\"{0}\"", "Home Timeline"));
 ```
