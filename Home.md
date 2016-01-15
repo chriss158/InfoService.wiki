@@ -5,7 +5,7 @@ In this wiki you will find some useful informations about the plugin. Especially
 ## Topics
 
 * [Feature overview](Feature overview) - See all features of InfoService
-* [Screenshots](Screenshots) - Screenshots from InfoService v1.83
+* [Screenshots](Screenshots) - Screenshots from InfoService v1.85
 
 * [Plugin installation](Plugin installation) - Read how to install InfoService
 * [How to use (Users)](How to use (Users)) - Read how to use InfoService as a normal MediaPortal user
