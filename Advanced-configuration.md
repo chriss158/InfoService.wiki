@@ -8,7 +8,7 @@ Here you can setup some settings, which the normal user doesn't need.
 This sets the name of the plugin in the normal home screen on MediaPortal. This setting doesn't apply on the Basichome screen of MediaPortal.
 
 ### Developer mode:
-This enables the developer mode. When enabled, it is easier to skin the NotifyBar (infoservice.notifybar.xml) because the NotifyBar dialog will be displayed every 25 seconds with an 20 seconds timeout. The text in this dialog will be created randomly.
+This enables the developer mode. When enabled, it is easier to skin the NotifyBar (infoservice.notifybar.xml) because the NotifyBar dialog will be displayed every 25 seconds with an 20 seconds timeout. The text in this dialog will be created randomly. Also if you click ok on the NotifyBar you will directory to random feed or to a random twitter timeline.
 
 ## Logging
 
